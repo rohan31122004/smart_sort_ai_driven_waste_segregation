@@ -1,0 +1,13 @@
+model_path: models/best.pt
+confidence_threshold: 0.50
+image_size: 640
+camera_source: 0
+serial:
+  baudrate: 9600
+  timeout: 1.0
+  cooldown_seconds: 2.0
+class_names:
+  - food waste
+  - paper
+  - metal
+  - plastic cover

@@ -1,0 +1,10 @@
+# Replace the path with the absolute path to your dataset root if needed.
+path: ./data/waste_dataset
+train: images/train
+val: images/val
+
+names:
+  0: food waste
+  1: paper
+  2: metal
+  3: plastic cover
